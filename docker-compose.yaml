@@ -1,0 +1,13 @@
+version: '2.2'
+services:
+  fabric-service:
+    # 运行后容器名称
+    container_name: 'fabric-service'
+    # 构建镜像上下文路径，依据 ./Dockerfile 构建镜像
+    build: .
+    # 依赖的镜像名称
+    image: 'fabric-service'
+
+    # '宿主机端口:容器端口'
+    ports:
+      - '3001:3000'

@@ -1,0 +1,7 @@
+# 不需要打包进 Docker Image 里的文件进行过滤
+.git
+.gitignore
+node_modules
+.env
+
+*.id
